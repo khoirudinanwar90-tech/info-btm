@@ -43,4 +43,4 @@ Untuk mengunggah dan menghubungkan kode ini ke repositori GitHub Anda, jalankan 
 - **Next.js 15** (App Router)
 - **Tailwind CSS** & **ShadCN UI**
 - **Firebase** (Siap untuk Auth & Firestore)
-- **Google Genkit** (AI Agent)
+- **Google Genkit** (AI Agent)# info-btm
