@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-news",
+      "description": "City news and journalism",
+      "imageUrl": "https://picsum.photos/seed/info-btm-1/1200/600",
+      "imageHint": "city journalism"
+    },
+    {
+      "id": "tech-news",
+      "description": "Technology innovations",
+      "imageUrl": "https://picsum.photos/seed/info-btm-2/800/500",
+      "imageHint": "technology innovation"
+    },
+    {
+      "id": "sports-news",
+      "description": "Sports action",
+      "imageUrl": "https://picsum.photos/seed/info-btm-3/800/500",
+      "imageHint": "sports stadium"
+    },
+    {
+      "id": "local-news",
+      "description": "Local community",
+      "imageUrl": "https://picsum.photos/seed/info-btm-4/800/500",
+      "imageHint": "local community"
+    },
+    {
+      "id": "business-news",
+      "description": "Business finance",
+      "imageUrl": "https://picsum.photos/seed/info-btm-5/800/500",
+      "imageHint": "business finance"
+    }
+  ]
 }
